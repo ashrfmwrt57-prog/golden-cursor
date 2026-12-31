@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o golden-cursor.zip
+      - run: sed -i 's/AbstractButtonWidget/ClickableWidget/g' golden-cursor/src/main/java/com/example/goldencursor/CursorManager.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
